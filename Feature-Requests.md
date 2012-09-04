@@ -6,6 +6,15 @@ The ability to consume multi-part http requests and create multi-part http respo
 * Status: Accepted
 * For: 1.0
 
+## Request Function Module
+The ability to interrogate the entire HTTP Request programatically.
+
+* Requested by: Andy Bunce, Loren Calhander, Christian Grün, Efraim Feinstein
+* Status: Accepted
+* For: 1.0
+
+A separate HTTP Request Module specification will be created, most likely as an EXPath project. This specification should remain completely standalone from RESTXQ, whilst useable from RESTXQ its scope should be much wider.
+
 ## EXPath Package Support
 The ability to set the base-uri of a Resource Function, based on its EXPath Package Descriptor.
 * Requested by: Wolfgang Meier
