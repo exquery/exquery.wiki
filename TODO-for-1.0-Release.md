@@ -43,6 +43,7 @@ See https://github.com/exquery/exquery/wiki/Feature-Requests
 
 ## Error Codes
 * Finalise RESTXQ Error Codes and add to spec.
+See: https://github.com/exquery/exquery/issues/2
 * Specify defacto HTTP Response Codes when e.g. resource function not found.
 
 ## Test Suite
