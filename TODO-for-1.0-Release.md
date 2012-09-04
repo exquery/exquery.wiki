@@ -6,6 +6,17 @@
 
 If functions are to be defined which of these are request module vs rest module? Request module must be standalone!
 
+## Fix to Default Parameters to Parameter Annotations
+The XQuery 3.0 spec does not allow Sequences inside Annotations, because the values are simple literals, i.e. untyped in the XDM model. So how do we allow a sequence to be passed as a default value, the answer is to allow N literals:
+
+e.g. The following is valid:
+
+%rest:query-param("answer", "{$answer}", 42, 43, 44) 
+
+e.g. The following is INVALID:
+
+%rest:query-param("answer", "{$answer}", (42, 43, 44)) 
+
 ## Unify names Serialisation Annotations and Serialisation Properties
 Unify names and code used in the Serialisation Annotations and Serialisation Properties set in rest:response
 
