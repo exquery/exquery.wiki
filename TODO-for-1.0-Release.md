@@ -1,0 +1,50 @@
+# RESTXQ TODO
+
+## Use Cases for Constructing/Returning/rewritting URIs
+1. Location header in the response
+2. Content Body - e.g. html etc
+
+If functions are to be defined which of these are request module vs rest module? Request module must be standalone!
+
+## Unify names Serialisation Annotations and Serialisation Properties
+Unify names and code used in the Serialisation Annotations and Serialisation Properties set in rest:response
+
+## Fix the Type System
+Refactor and fix the Type System i.e. XDM package stuff. See TODO comments in the eXist-db implementation code
+There should be no concrete types in EXQuery XDM package, remove StringValue and BinaryValue from EXQuery.
+
+## Make all Constraints Optional
+e.g. At the moment %rest:path is mandatory on Resource Functions, make this and %rest:method optional.
+
+## HTTP mechanics
+### Resource Function Precedence
+Add to the spec. the precedence of Resource Function selection against a Request
+#### Most Specific First
+1. Method, Path, Media-Type etc
+2. Method, Path
+3. Path, Media Type
+4. Path
+5. Method, Media Type
+6. Method
+7. Media Type
+
+### URI Path Precedence
+Add to the spec. what makes a path more specific e.g. segment length etc
+See https://github.com/exquery/exquery/issues/1 (comment 2 from Christian)
+
+### Media Type Precedence
+Add to the spec. what makes a media type more specific e.g. application/* vs application/xml
+
+## Serialization Annotations and XML (output:)
+Separate Output Annotations Document or chapter? - reference the W3C serialization spec. heavily
+
+## Error Codes
+* Finalise RESTXQ Error Codes and add to spec.
+* Specify defacto HTTP Response Codes when e.g. resource function not found.
+
+## Test Suite
+Complete test suite needed.
+* Loads Resource Functions to Processor (expectation).
+* HTTP invokes Resource Functions
+* Check responses of HTTP calls.
+* Make sure to test all error codes and http responses.
