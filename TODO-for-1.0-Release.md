@@ -1,6 +1,6 @@
 # RESTXQ TODO
 
-## Use Cases for Constructing/Returning/rewritting URIs
+## Use Cases for Constructing/Returning/Rewritting URIs
 1. Location header in the response
 2. Content Body - e.g. html etc
 
@@ -37,6 +37,9 @@ Add to the spec. what makes a media type more specific e.g. application/* vs app
 
 ## Serialization Annotations and XML (output:)
 Separate Output Annotations Document or chapter? - reference the W3C serialization spec. heavily
+
+## Extra Features for 1.0
+See https://github.com/exquery/exquery/wiki/Feature-Requests
 
 ## Error Codes
 * Finalise RESTXQ Error Codes and add to spec.
