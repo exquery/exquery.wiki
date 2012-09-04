@@ -9,6 +9,22 @@ If functions are to be defined which of these are request module vs rest module?
 ## Unify names Serialisation Annotations and Serialisation Properties
 Unify names and code used in the Serialisation Annotations and Serialisation Properties set in rest:response
 
+## Implement missing annotations in EXQuery code
+* %rest:header-param
+* %rest:cookie-param
+
+* %output:byte-order-mark
+* %output:cdata-section-elements
+* %output:doctype-public
+* %output:doctype-systemmark
+* %output:escape-uri-attributes
+* %output:include-content-type
+* %output:normalization-form
+* %output:standalone
+* %output:undeclare-prefixes
+* %output:use-character-maps
+* %output:version
+
 ## Fix the Type System
 Refactor and fix the Type System i.e. XDM package stuff. See TODO comments in the eXist-db implementation code
 There should be no concrete types in EXQuery XDM package, remove StringValue and BinaryValue from EXQuery.
