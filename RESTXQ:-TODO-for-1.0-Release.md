@@ -69,7 +69,7 @@ Separate Output Annotations Document or chapter? - reference the W3C serializati
 See https://github.com/exquery/exquery/wiki/Feature-Requests
 
 ## Error Codes
-* see [RESTXQ: Errors](https://github.com/exquery/exquery/wiki/RESTXQ:-Errors])
+* see [RESTXQ: Errors](https://github.com/exquery/exquery/wiki/RESTXQ:-Errors)
 
 ## Test Suite
 Complete test suite needed.
