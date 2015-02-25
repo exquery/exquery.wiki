@@ -1,3 +1,5 @@
+Back to: [RESTXQ: TODO for 1.0 Release](https://github.com/exquery/exquery/wiki/RESTXQ:-TODO-for-1.0-Release)
+
 * Finalise RESTXQ Error Codes and add to spec.
 See: https://github.com/exquery/exquery/issues/2
 * Specify defacto HTTP Response Codes when e.g. resource function not found.
